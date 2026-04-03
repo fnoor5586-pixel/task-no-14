@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EARTHBOUND | Discover Your Next Adventure</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam_Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --primary: #8c4a00;
+            --primary-container: #ffdcc0;
+            --on-primary: #ffffff;
+            --on-primary-container: #2d1600;
+            --secondary-container: #f3dfd1;
+            --on-secondary-container: #261a11;
+            --background: #fff8f5;
+            --on-background: #211a15;
+            --surface: #fff8f5;
+            --on-surface: #211a15;
+            --surface-variant: #f3dfd1;
+            --on-surface-variant: #52443a;
+            --outline: #847469;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .glass-effect {
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .font-body {
+            font-family: 'Be_Vietnam_Pro', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#fff8f5] text-[#211a15] selection:bg-[#ffdcc0] selection:text-[#2d1600]">
+<!-- TopAppBar -->
+<header class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] max-w-7xl rounded-full z-50 bg-[#fdf5ee]/70 dark:bg-stone-950/70 backdrop-blur-xl shadow-[0_12px_32px_rgba(49,46,42,0.06)] flex justify-between items-center px-8 py-3">
+<div class="flex items-center gap-4">
+<button class="text-amber-700 md:hidden" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="text-xl font-bold tracking-tighter text-[#312e2a] dark:text-[#fdf5ee]">EARTHBOUND</span>
+</div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8 text-sm tracking-wide font-semibold">
+<a class="text-amber-800 border-b-2 border-amber-600 transition-colors duration-300" href="#featured-expeditions">Destinations</a>
+<a class="text-[#312e2a]/70 hover:text-amber-600 transition-colors duration-300" href="#journal-section">Journal</a>
+<a class="text-[#312e2a]/70 hover:text-amber-600 transition-colors duration-300" href="#featured-expeditions">Expeditions</a>
+<a class="text-[#312e2a]/70 hover:text-amber-600 transition-colors duration-300" href="#newsletter-section">Contact</a>
+</nav>
+<button class="text-amber-700">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<main class="overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center pt-24 px-6 md:px-12 lg:px-24">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="Orange sandstone mountains" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8G3CbUJEdRl7HP80YRMhE7pcns6zf01KM-BsIM8mAcFwDaTVkdjmfaHJfkc0kR0GdgCx3U3hBUpmIsA13WG-6MA6OBifVatV81qN9sZ9hlu0S4FvzChqDQmfTRaRs8x8SgfTEFStu9xp7qIkv_1KW2RGMp2wlf2cTiQL3_k3-mejqsfIe-jEv4Wl8HVjJXL1QDcyrizlOtaudCWP0vAVDFoDD-rLT0TIwDjQuKIpDhQQ7oKrLrGSxPGscvXFFN164eHZasFuZNjw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#fff8f5] via-transparent to-transparent opacity-60"></div>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<div class="relative z-10 max-w-3xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-[#f3dfd1] text-[#261a11] text-xs font-semibold mb-6 tracking-wider">NEW EXPEDITION 2024</span>
+<h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-[0.95] mb-8">
+                Discover Your<br/>Next <span class="text-amber-700 italic">Adventure</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-[#52443a] max-w-xl mb-10 leading-relaxed">
+                We curate storytelling through travel. Join us on a journey to the most remote corners of the earth, where every horizon tells a new story.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-8 py-4 rounded-full bg-amber-700 text-white font-bold text-lg shadow-lg hover:scale-105 transition-transform" id="hero-book-btn">
+                    Book a Tour
+                </button>
+<button class="px-8 py-4 rounded-full bg-white/80 backdrop-blur-md text-[#211a15] font-semibold text-lg hover:bg-white transition-colors" id="hero-journal-btn">
+                    Read the Journal
+                </button>
+</div>
+</div>
+</section>
+<!-- Featured Tours Carousel -->
+<section class="py-24 bg-[#fcf1e8]" id="featured-expeditions">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-2">Our Featured Expeditions</h2>
+<p class="text-[#52443a]">Hand-picked journeys for the deliberate wanderer.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full bg-white flex items-center justify-center text-amber-700 shadow-sm hover:bg-amber-50" id="carousel-prev">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-amber-700 flex items-center justify-center text-white shadow-md hover:bg-amber-800" id="carousel-next">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-6 pb-8 -mx-6 px-6 snap-x" id="tours-carousel">
+<!-- Tour Card 1 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-start group cursor-pointer">
+<div class="relative h-[480px] rounded-2xl overflow-hidden mb-6">
+<img alt="Tropical Archipelago" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWLFCGb5jLUq_AFfWYX4179UISDyHohy-JmRrVOCVYU_ryi6swQ4PdEi3a3D_0pVHyMhvWdQFRPNT-h4uXoEoIb9ljuyEJtfpF7_lKgUPoSHpSFXYKQ-KOhFOy3ovOk1KKD0keYxVF8djIXoZbSvb0WbUY8DrDpaYew_g4Fu73xnFLtfTWpRLPPcYEg_G-YWoIgnmQEvyE76N1BgqBAacSTCTHeJd1YErjmKtydaQLk264c7dqlbi6q3pBzFVjb6-AM7AXxQdtO1w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold uppercase tracking-widest">Culture</span>
+<span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-[10px] font-bold uppercase tracking-widest">8 Days</span>
+</div>
+<h3 class="text-white text-2xl font-bold">The Hidden Archipelago</h3>
+</div>
+</div>
+<div class="flex justify-between items-center px-2">
+<span class="text-[#52443a] text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Southeast Asia
+                        </span>
+<span class="font-bold text-amber-700 text-xl">from $2,450</span>
+</div>
+</div>
+<!-- Tour Card 2 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-start group cursor-pointer">
+<div class="relative h-[480px] rounded-2xl overflow-hidden mb-6">
+<img alt="Mountain Road" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRjwerL-vzXJWJamiqzhBhdISYNaS5oZVGXGOhz5e8D1FVc6z_hWDG5Jd67EHjdjT6jQEZfOGQEapUHuz1wzxE_-2BvCAtrcPWQ2eDs1WaTvHfLe9BApdPwQk8OyD1HrWMpHZjg1yK6AGM5gJJaiGvYxi3cIKUB9J3Yg9bRKL0ki1YKrIDeJt6I9pluZafnV5vzjQMSqJpl9uJbUm5jazntYwTG8cfmKQFOJhN-ASs00bn8Ok3Lk12ePY6L6dnsZHZkyWbSWCJiFM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold uppercase tracking-widest">Hiking</span>
+<span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-[10px] font-bold uppercase tracking-widest">5 Days</span>
+</div>
+<h3 class="text-white text-2xl font-bold">The Golden Ridge Way</h3>
+</div>
+</div>
+<div class="flex justify-between items-center px-2">
+<span class="text-[#52443a] text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Dolomites, Italy
+                        </span>
+<span class="font-bold text-amber-700 text-xl">from $1,890</span>
+</div>
+</div>
+<!-- Tour Card 3 -->
+<div class="min-w-[300px] md:min-w-[400px] snap-start group cursor-pointer">
+<div class="relative h-[480px] rounded-2xl overflow-hidden mb-6">
+<img alt="Desert Safari" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAawZPd-N9Dw_bwwy5F97iH0kH1HK23FZ8ktNLpVshwGZDA3KW132G53n3-bB4i0ZvUnQp9Pig8EUL8ci7f7KUnkPFB37U1zAy6qeB2jF5mMHd5CZPilcwDu3fxxsxjTLHrqKFEv4JEbA0M9peROqJ2SFSLH4AwV8EZoTyWCMSM97DPrLBwHUSBKB3m_KZSVJ1t8hvY215iscqPk43eakfhNTALI5L5-s9jDYL2FMaftOE2gvC8Ng5nQ_DopLVfChliI4HhJyXuE0A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="flex items-center gap-2 mb-2">
+<span class="px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-bold uppercase tracking-widest">Luxury</span>
+<span class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-[10px] font-bold uppercase tracking-widest">4 Days</span>
+</div>
+<h3 class="text-white text-2xl font-bold">Starlit Sands Safari</h3>
+</div>
+</div>
+<div class="flex justify-between items-center px-2">
+<span class="text-[#52443a] text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">location_on</span> Wadi Rum, Jordan
+                        </span>
+<span class="font-bold text-amber-700 text-xl">from $3,200</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Journal Feed -->
+<section class="py-24" id="journal-section">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16 text-center">
+<h2 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">The Journal</h2>
+<p class="text-[#52443a] max-w-2xl mx-auto">First-hand accounts, travel tips, and philosophical musings from our guides around the globe.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<!-- Feature Post -->
+<article class="md:col-span-8 group">
+<div class="relative aspect-[16/10] rounded-2xl overflow-hidden mb-6 shadow-xl">
+<img alt="Tuscan Valley" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKOX5w2kufXLNGVaO6rgocqx7DxFYklW30XdnfRv7GxWIfJZUJCJFQ4SS_JX-0bf3-vCyuf_xheIt22vcz_94Qj5vQ9JGVIEm78VBE-vvweFrsVHWh2RTu7ddmzAzClI1qlH4NARolaON5zXAzPHeyJYF1byTmAdFKgfcS7dQZLjprHeJT9kI3Ovyy0yNj9oR28Ro6g95zDrGunLQKQ7aYZlH_xnUKGXrAqlbJmV1cv_LYHJoBIEvQZ0Yu8ZacOGF29srDYehWxHQ"/>
+</div>
+<div class="max-w-2xl">
+<div class="flex items-center gap-4 mb-4">
+<span class="text-amber-700 font-bold text-sm tracking-wide">MAY 12, 2024</span>
+<span class="w-8 h-px bg-stone-300"></span>
+<span class="text-[#52443a] text-sm font-body">By Elena Rossi</span>
+</div>
+<h3 class="text-3xl font-bold mb-4 group-hover:text-amber-700 transition-colors leading-tight">The Art of Slow Travel: Finding Quiet in the World's Loudest Cities</h3>
+<p class="text-[#52443a] font-body mb-6 text-lg">In an era of checklist tourism, we explore the transformative power of staying still. Why your next trip should involve fewer flights and more long afternoons in local libraries...</p>
+<a class="inline-flex items-center gap-2 text-amber-800 font-bold group-hover:gap-4 transition-all" href="#">
+                            Read Article <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Side Posts -->
+<div class="md:col-span-4 flex flex-col gap-12">
+<article class="group">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-4 shadow-md">
+<img alt="Oaxacan Textiles" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA52ZFekmWpReL7WLaFYVLrQyWGj5gvMWeeiU-a4sLTSvesx8ek37k05E3V9otA8AtRCUz5HYfOh0jELt_e9LVu-p6GyloahoBLhtvtr6kCv8xUUhfZ5XqsPt-svUYzqxkXHlE97YKtb9601r4NEtVwLYu0Pt4hm_f9lDNhNqK_altIakklOzUH2Z8cyfVtB8TqNBcWz2Tl7uvcllS5bSoafhVyZ8cg5CiH7TeRYgqoTOOuq3QE5_7bleNLdSf7MtorLgN5bKQ3tzg"/>
+</div>
+<span class="text-amber-700 text-xs font-bold tracking-widest block mb-2 uppercase">Culture</span>
+<h4 class="text-xl font-bold mb-2 group-hover:text-amber-700 transition-colors">Woven Histories: Oaxacan Craftsmanship</h4>
+<p class="text-[#52443a] text-sm font-body line-clamp-2">Discovering the ancient techniques behind Mexico's most vibrant traditions.</p>
+</article>
+<article class="group">
+<div class="relative aspect-video rounded-xl overflow-hidden mb-4 shadow-md">
+<img alt="Hiking Gear" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeFM-xNLgTd9DMvuuaCkfLfJs4aDx-OGoFndPwL5Vju9MzBri8kfVcGwgT6Sq2SGeIu0VYeRsa7dQ4d1ADq3KXxbAUVdkfkJqeRuZsUsWK4QA5sutRhFZhCWVAy4KcOaK40QLqjvisaPUMDl8CBG5FhPoYgYM0l4RueObaLPh5GpPZB-AZoRxiXvi1q_lO9scgLBNPfMXemSWFoRE_M0n8FvvOjkh7-G4hy_x8yI0yakl1v6mqus165YMtPNdiczugDQsomeQM_80"/>
+</div>
+<span class="text-amber-700 text-xs font-bold tracking-widest block mb-2 uppercase">Gear</span>
+<h4 class="text-xl font-bold mb-2 group-hover:text-amber-700 transition-colors">Essentials for the Uncharted Path</h4>
+<p class="text-[#52443a] text-sm font-body line-clamp-2">Our definitive list of the only gear you'll actually need for a month in the wild.</p>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 px-6" id="newsletter-section">
+<div class="max-w-5xl mx-auto rounded-3xl bg-[#f3dfd1] overflow-hidden relative shadow-2xl">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[300px] absolute -right-20 -top-20">explore</span>
+</div>
+<div class="px-8 py-16 md:p-20 text-center relative z-10">
+<h2 class="text-3xl md:text-5xl font-extrabold mb-6">Join the Wanderer's Guild</h2>
+<p class="text-[#52443a] text-lg mb-10 max-w-xl mx-auto font-body">Get exclusive first access to new tour dates and monthly editorial letters sent directly from the trail.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto" id="newsletter-form">
+<input class="flex-grow px-6 py-4 rounded-full border-none focus:ring-2 focus:ring-amber-700 text-[#211a15] placeholder:text-stone-400" id="email-input" placeholder="Your email address" required="" type="email"/>
+<button class="px-8 py-4 rounded-full bg-[#211a15] text-white font-bold hover:bg-black transition-colors" type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-900 text-stone-300 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<span class="text-2xl font-bold text-white tracking-tighter">EARTHBOUND</span>
+<p class="max-w-sm leading-relaxed font-body">
+                Celebrating the world's diverse landscapes and cultures through curated expeditions and authentic storytelling.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center text-amber-500 hover:bg-stone-700" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center text-amber-500 hover:bg-stone-700" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center text-amber-500 hover:bg-stone-700" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h5 class="font-bold text-white mb-6 uppercase text-xs tracking-widest">Explore</h5>
+<ul class="space-y-4 font-body">
+<li><a class="hover:text-amber-500 transition-colors" href="#featured-expeditions">Destinations</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#journal-section">Journal</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#featured-expeditions">Expeditions</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-white mb-6 uppercase text-xs tracking-widest">Support</h5>
+<ul class="space-y-4 font-body">
+<li><a class="hover:text-amber-500 transition-colors" href="#">Contact</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">FAQ</a></li>
+<li><a class="hover:text-amber-500 transition-colors" href="#">Privacy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 mt-16 pt-8 border-t border-stone-800 text-center md:text-left">
+<p class="text-xs opacity-50">© 2024 The Earthbound Wanderer. Crafted for explorers.</p>
+</div>
+</footer>
+<!-- Mobile Overlay -->
+<div class="fixed inset-0 bg-white z-[100] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-500 md:hidden" id="mobile-menu-overlay">
+<button class="absolute top-8 right-8 text-stone-900" id="close-menu-btn">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<nav class="flex flex-col items-center gap-8 text-3xl font-bold">
+<a class="text-amber-700" href="#featured-expeditions">Destinations</a>
+<a href="#journal-section">Journal</a>
+<a href="#featured-expeditions">Expeditions</a>
+<a href="#newsletter-section">Contact</a>
+</nav>
+</div>
+<!-- JS Implementation -->
+<script>
+    /**
+     * 3. GLOBAL STATE
+     * Tracks the application-wide state.
+     */
+    const appState = {
+        isMenuOpen: false,
+        activeSection: 'home',
+        isSubscribed: false
+    };
+
+    /**
+     * 5. FUNCTION STATE / CLOSURES
+     * A closure-based system to handle toast notifications.
+     */
+    function createNotificationSystem() {
+        let notificationsCount = 0; // Local state inside closure
+
+        return {
+            notify: (message, type = 'success') => {
+                notificationsCount++;
+                console.log(`[Notification #${notificationsCount}] (${type}): ${message}`);
+                
+                // Simple alert for demonstration, could be replaced with a DOM toast
+                alert(message);
+            }
+        };
+    }
+
+    const toast = createNotificationSystem();
+
+    /**
+     * 1. FUNCTION DECLARATIONS
+     * Primary initialization logic.
+     */
+    function init() {
+        setupEventListeners();
+        handleScrollTracking();
+    }
+
+    /**
+     * Logic to handle primary event listeners.
+     */
+    function setupEventListeners() {
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const closeBtn = document.getElementById('close-menu-btn');
+        const overlay = document.getElementById('mobile-menu-overlay');
+        const newsletterForm = document.getElementById('newsletter-form');
+        const carousel = document.getElementById('tours-carousel');
+        const prevBtn = document.getElementById('carousel-prev');
+        const nextBtn = document.getElementById('carousel-next');
+
+        /**
+         * 2. ARROW FUNCTIONS
+         * Used for event handlers and UI updates.
+         */
+        const toggleMobileMenu = (open) => {
+            appState.isMenuOpen = open;
+            if (open) {
+                overlay.classList.remove('translate-x-full');
+            } else {
+                overlay.classList.add('translate-x-full');
+            }
+        };
+
+        // UI Interactions
+        menuBtn?.addEventListener('click', () => toggleMobileMenu(true));
+        closeBtn?.addEventListener('click', () => toggleMobileMenu(false));
+
+        // Carousel Navigation
+        if (carousel) {
+            const scrollStep = 400;
+            prevBtn?.addEventListener('click', () => {
+                carousel.scrollBy({ left: -scrollStep, behavior: 'smooth' });
+            });
+            nextBtn?.addEventListener('click', () => {
+                carousel.scrollBy({ left: scrollStep, behavior: 'smooth' });
+            });
+        }
+
+        // Form Submission with Validation
+        newsletterForm?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            /**
+             * 4. LOCAL STATE
+             * Scoped variable for capturing and processing input.
+             */
+            const emailInput = document.getElementById('email-input');
+            const userEmail = emailInput.value.trim();
+
+            if (validateEmail(userEmail)) {
+                appState.isSubscribed = true; // Update Global State
+                toast.notify(`Welcome to the Guild! We've sent a map to ${userEmail}.`, 'success');
+                newsletterForm.reset();
+            } else {
+                toast.notify('Please provide a valid compass for us to reach you (email).', 'error');
+            }
+        });
+
+        // Smooth Scroll anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = anchor.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                    // Close menu if mobile
+                    if (appState.isMenuOpen) toggleMobileMenu(false);
+                }
+            });
+        });
+
+        // Hero Buttons
+        document.getElementById('hero-book-btn')?.addEventListener('click', () => {
+            document.querySelector('#featured-expeditions')?.scrollIntoView({ behavior: 'smooth' });
+        });
+        document.getElementById('hero-journal-btn')?.addEventListener('click', () => {
+            document.querySelector('#journal-section')?.scrollIntoView({ behavior: 'smooth' });
+        });
+    }
+
+    /**
+     * Utility Arrow Function for validation
+     */
+    const validateEmail = (email) => {
+        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return re.test(email);
+    };
+
+    /**
+     * Scroll Tracking using Arrow Function and Array Methods*/
+    function handleScrollTracking() {
+        const sections = ['featured-expeditions', 'journal-section', 'newsletter-section'];
+        
+        window.addEventListener('scroll', () => {
+            const scrollPos = window.scrollY + 100;
+            
+            // Using forEach (Array method) to update current section state
+            sections.forEach(id => {
+                const el = document.getElementById(id);
+                if (el && scrollPos >= el.offsetTop && scrollPos < el.offsetTop + el.offsetHeight) {
+                    appState.activeSection = id;
+                }
+            });
+        });
+    }
+
+    // Run app
+    init();
+</script>
+</body></html>
